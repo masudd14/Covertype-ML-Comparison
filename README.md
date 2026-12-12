@@ -299,7 +299,7 @@ Follow the numbered notebooks from `01` through `06` to reproduce every experime
 > [!NOTE]
 > To comply with GitHub's 100 MB file limit, the large model weight file (`final_pip_model.pkl`, ~637 MB) and large CSV data dumps (`*.csv`, `*.data`) are excluded via `.gitignore`.
 > * The lightweight transformers (`scaler.pkl` at 3 KB and `pca_model.pkl` at 19 KB) are checked into the repository to allow inference pipelines.
-> * To reproduce `final_pip_model.pkl`, simply final.ipynb` on your machine.
+> * To reproduce `final_pip_model.pkl`, simply 06_final_evaluation.ipynb` on your machine.
 
 ---
 
